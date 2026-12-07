@@ -1,0 +1,20 @@
+function sumArray(array) {
+  
+  if (!Array.isArray(array) || array.length < 2 ){
+  
+  return 0;
+  }
+  
+  let highest = Math.max(...array);
+  let lowest = Math.min(...array);
+
+
+  
+ array.splice(array.indexOf(lowest),1);
+  
+  array.splice( array.indexOf(highest),1);
+  
+
+  return array.reduce((sum,current) => sum + current, 0);
+}
+console.log(sumArray([3, 4, 6, 7, 8]));
