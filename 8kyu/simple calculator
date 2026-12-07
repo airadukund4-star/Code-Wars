@@ -1,0 +1,31 @@
+function calculator(a,b,sign){
+  
+  let result;
+  let fa = +a;
+  let fb = +b;
+  let rep ='unknown value';
+
+
+  
+  switch (sign) {
+      case '+':
+          result = fa + fb;
+          break;
+      case "-":
+          result = fa - fb;
+          break;
+      case "*":
+          result = fa * fb;
+          break;
+      case "/":
+          result = fa / fb;
+          break;
+      default:
+          return rep;
+  }
+  if (Number.isNaN(result)) {
+    return rep;
+  } else {
+    return result;
+  }
+}
