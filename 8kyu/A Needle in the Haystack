@@ -1,0 +1,12 @@
+function findNeedle(haystack) {
+  let currentItem;
+  for (let currentIdex = 0; currentIdex <= haystack.length; currentIdex++) {
+    
+    currentItem = haystack[currentIdex];
+    
+    if (currentItem == "needle"){
+      return `found the needle at position ${currentIdex}`;
+    }
+  }
+  return 'found no needle'
+}
