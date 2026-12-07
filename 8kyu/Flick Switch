@@ -1,0 +1,15 @@
+function flickSwitch(arr){
+  let solution = [];
+  let assignThisValue = true;
+  
+  for (let i = 0; i < arr.length; i++){
+    if (arr[i] != 'flick'){
+      solution[i] = assignThisValue;
+    }else {
+      assignThisValue = !(assignThisValue);
+      solution[i] = assignThisValue;
+    }
+  }
+  
+  return solution;
+}
