@@ -1,0 +1,14 @@
+function mango(quantity, price){
+  let totalCoast = 0;
+  let freeMango = 0;
+  let paidMango = 0;
+  for (let mango = 1; mango <= quantity; mango++) {
+    if (mango % 3 != 0) {
+      paidMango += 1;
+    }else {
+      freeMango += 1;
+    }
+  }
+  totalCoast = paidMango * price;
+  return totalCoast;
+}
