@@ -1,0 +1,7 @@
+function xor(a, b) {
+  let answer = (Boolean(a) && Boolean(b)) ? false :
+    (Boolean(a) || Boolean(b)) ? true :
+    (!Boolean(a) && !Boolean(b)) ? false : true;
+  
+  return answer;
+}
