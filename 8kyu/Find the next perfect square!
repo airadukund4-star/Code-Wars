@@ -1,0 +1,14 @@
+function findNextSquare(sq) {
+  let checkSq = Number.isInteger(Math.sqrt(sq));
+  let nextNum = sq + 1;
+  
+  if (!checkSq){
+    return -1;
+  }
+  
+  while (!(Number.isInteger(Math.sqrt(nextNum)))){
+    nextNum++;
+  }
+  
+  return nextNum;
+}
