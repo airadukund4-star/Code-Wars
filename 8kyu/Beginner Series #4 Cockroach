@@ -1,0 +1,4 @@
+function cockroachSpeed(s) {
+  let c = s * 100000 / 3600;
+  return parseInt(c);
+}
