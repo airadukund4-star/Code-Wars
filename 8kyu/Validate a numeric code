@@ -1,0 +1,2 @@
+let validateCode = (code) =>   {  return (String(code).split("")[0] === "1" || String(code).split("")[0] === "2" || String(code).split("")[0] === "3") ? true : false;
+}
