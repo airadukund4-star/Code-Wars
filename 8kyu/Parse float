@@ -1,0 +1,7 @@
+function parseF(s) {
+  s = parseFloat(s);
+  if (Number.isNaN(s)) {
+    return null;  
+  }
+  return s;
+}
